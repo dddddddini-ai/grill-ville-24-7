@@ -89,7 +89,7 @@
     opacity: 0; transform: translateY(14px); transition: opacity 0.4s ease, transform 0.4s ease;
   }
   .card.visible { opacity: 1; transform: translateY(0); }
-  .card-media { height: 185px; background: #060911; position: relative; overflow: hidden; }
+  .card-media { height: 195px; background: #070B14; position: relative; overflow: hidden; }
   .card-media img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.3s ease; }
   .card:hover .card-media img { transform: scale(1.04); }
   .card-tag {
@@ -193,20 +193,20 @@
 
 <script>
 const menuData = [
-  { id: 1, cat: 'shawarma', tag: 'ХИТ ПРОДАЖ', name: 'Шаурма «Классика Гриль-Виля»', meta: '380 г • Вертел + гриль', desc: 'Сочное куриное мясо с вертела, томаты, огурцы, капуста, фирменный чесночный и томатный соусы.', price: 280, img: 'images/shawarma.jpg' },
-  { id: 2, cat: 'shawarma', tag: '', name: 'Шаурма «Сырный Виль»', meta: '400 г • Двойной чеддер', desc: 'Мясо с вертела, свежие овощи, двойная порция тягучего сыра чеддер и нежный сырный соус.', price: 320, img: 'images/shawarma.jpg' },
-  { id: 3, cat: 'shawarma', tag: 'ОСТРОЕ', name: 'Шаурма «Острый Огонь»', meta: '390 г • С халапеньо', desc: 'Курица с вертела, свежие овощи, перчики халапеньо и пикантный соус чили-барбекю.', price: 300, img: 'images/shawarma.jpg' },
-  { id: 4, cat: 'shawarma', tag: 'XXL', name: 'Мега-Вертел XXL', meta: '520 г • Двойное мясо', desc: 'Максимальная порция мяса с вертикального вертела для тех, кто по-настоящему проголодался.', price: 370, img: 'images/shawarma.jpg' },
-  { id: 5, cat: 'grill', tag: 'ФИРМЕННОЕ', name: 'Курица-гриль в лаваше', meta: '400 г • Мякоть с гриля', desc: 'Нежная мякоть румяной курицы-гриль, маринованные корнишоны, томаты, капуста и два соуса.', price: 300, img: 'images/grill_roll.jpg' },
+  { id: 1, cat: 'shawarma', tag: 'ХИТ ПРОДАЖ', name: 'Шаурма «Классика Гриль-Виля»', meta: '380 г • Вертел + гриль', desc: 'Сочное куриное мясо с вертела, томаты, огурцы, капуста, фирменный чесночный и томатный соусы.', price: 280, img: 'images/shawarma_classic.jpg' },
+  { id: 2, cat: 'shawarma', tag: '', name: 'Шаурма «Сырный Виль»', meta: '400 г • Двойной чеддер', desc: 'Мясо с вертела, свежие овощи, двойная порция тягучего сыра чеддер и нежный сырный соус.', price: 320, img: 'images/shawarma_cheese.jpg' },
+  { id: 3, cat: 'shawarma', tag: 'ОСТРОЕ', name: 'Шаурма «Острый Огонь»', meta: '390 г • С халапеньо', desc: 'Курица с вертела, свежие овощи, перчики халапеньо и пикантный соус чили-барбекю.', price: 300, img: 'images/shawarma_spicy.jpg' },
+  { id: 4, cat: 'shawarma', tag: 'XXL', name: 'Мега-Вертел XXL', meta: '520 г • Двойное мясо', desc: 'Максимальная порция мяса с вертикального вертела для тех, кто по-настоящему проголодался.', price: 370, img: 'images/shawarma_xxl.jpg' },
+  { id: 5, cat: 'grill', tag: 'ФИРМЕННОЕ', name: 'Курица-гриль в лаваше', meta: '400 г • Мякоть с гриля', desc: 'Нежная мякоть румяной курицы-гриль, маринованные корнишоны, томаты, капуста и два соуса.', price: 300, img: 'images/grill_lavash.jpg' },
   { id: 6, cat: 'grill', tag: 'НА КОМПАНИЮ', name: 'Курица-гриль целая тушка', meta: '~1,15 кг • Термопакет', desc: 'Целый цыпленок в пряном маринаде с золотистой корочкой. Отдаем в фольгированном термопакете.', price: 650, img: 'images/chicken_whole.jpg' },
-  { id: 7, cat: 'grill', tag: '', name: 'Половинка курицы-гриль', meta: '~550 г • С пылу с жару', desc: 'Горячая половинка тушки гриль с румяной корочкой.', price: 350, img: 'images/chicken_whole.jpg' },
+  { id: 7, cat: 'grill', tag: '', name: 'Половинка курицы-гриль', meta: '~550 г • С пылу с жару', desc: 'Горячая половинка тушки гриль с румяной корочкой.', price: 350, img: 'images/chicken_half.jpg' },
   { id: 8, cat: 'fry', tag: '', name: 'Картофель Фри / По-деревенски', meta: '150 г • В коробке', desc: 'Хрустящая золотистая соломка с солью (160 ₽) или пряные дольки по-деревенски (170 ₽).', price: 160, img: 'images/fries.jpg' },
-  { id: 9, cat: 'fry', tag: 'ВЫГОДА 15%', name: 'Комбо «Хит дня»', meta: 'Шаурма + Фри + Напиток', desc: 'Шаурма «Классика Гриль-Виля» + Картофель Фри 150 г + Напиток 0,5 л.', price: 480, img: 'images/student.jpg' },
+  { id: 9, cat: 'fry', tag: 'ВЫГОДА 15%', name: 'Комбо «Хит дня»', meta: 'Шаурма + Фри + Напиток', desc: 'Шаурма «Классика Гриль-Виля» + Картофель Фри 150 г + Напиток 0,5 л.', price: 480, img: 'images/combo_hit.jpg' },
   { id: 10, cat: 'drinks', tag: 'ЗЕРНОВОЙ', name: 'Зерновой Американо / Капучино', meta: '200 / 300 мл • С собой', desc: 'Американо (100 ₽) или Капучино/Латте с пенкой (140 ₽). Ночью таксистам к шаурме бесплатно!', price: 100, img: 'images/coffee.jpg' },
   { id: 11, cat: 'drinks', tag: 'ХИТ С МАРШМЕЛЛОУ', name: 'Какао «Сладкий Виль»', meta: '300 мл • С зефирками', desc: 'Густой горячий какао с воздушным маршмеллоу (классический без маршмеллоу — 130 ₽).', price: 150, img: 'images/cocoa.jpg' },
   { id: 12, cat: 'drinks', tag: '', name: 'Чай листовой в ассортименте', meta: '300 мл • С сахаром', desc: 'Черный, зеленый или с бергамотом в плотном стакане с крышкой.', price: 70, img: 'images/tea.jpg' },
-  { id: 13, cat: 'student', tag: 'ДО 200 ₽', name: 'Мини-шаурма «Перемена»', meta: '230 г • Студенческое', desc: 'Мясо с вертела, хрустящие овощи и соус в удобном формате на перекус между парами.', price: 170, img: 'images/shawarma.jpg' },
-  { id: 14, cat: 'student', tag: 'КОМБО ДО 300 ₽', name: 'Комбо «Студент»', meta: 'Мини-шаурма + Фри + Чай/Какао', desc: 'Мини-шаурма «Перемена» + фри в стаканчике 100 г + горячий чай или какао 200 мл.', price: 290, img: 'images/student.jpg' }
+  { id: 13, cat: 'student', tag: 'ДО 200 ₽', name: 'Мини-шаурма «Перемена»', meta: '230 г • Студенческое', desc: 'Мясо с вертела, хрустящие овощи и соус в удобном формате на перекус между парами.', price: 170, img: 'images/mini_shawarma.jpg' },
+  { id: 14, cat: 'student', tag: 'КОМБО ДО 300 ₽', name: 'Комбо «Студент»', meta: 'Мини-шаурма + Фри + Чай/Какао', desc: 'Мини-шаурма «Перемена» + фри в стаканчике 100 г + горячий чай или какао 200 мл.', price: 290, img: 'images/combo_student.jpg' }
 ];
 
 let cart = {};
